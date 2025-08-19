@@ -1,0 +1,6 @@
+openai
+python-telegram-bot==20.4
+requests==2.32.3
+wikipedia==1.4.0
+
+
